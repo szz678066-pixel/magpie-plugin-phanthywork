@@ -1,0 +1,15 @@
+{
+    "name":  "magpie-plugin-phanthywork",
+    "version":  "1.0.0",
+    "type":  "module",
+    "main":  "./index.mjs",
+    "magpie":  {
+                   "name":  "PhanthyWork",
+                   "summary":  {
+                                   "zh":  "PhanthyWork 云端（Phanthy-fast 免费额度，OAuth 登录，独立 Chrome 窗口）",
+                                   "en":  "PhanthyWork cloud (Phanthy-fast free tier, OAuth sign-in, isolated Chrome window)"
+                               },
+                   "maxConcurrency":  4,
+                   "icon":  "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAPgSURBVHhe7Zs9iBNBFMevtLS0vNLySrtYZDZyeLt2XhmsTmyCWAg214mNNsJhdYXFFRZXprCwEa60ELQMmJ1ERfxAZBGLyHtOZPPmJfv1ZmcS7gd/kHN2dt/bmffezGy2ts45xwt73fGVpDe+mhdtsxEkvel2Eo0HidLDONJvkkjPCqXS93GkX8XR+P71SF+mfQZPotKdROlDMMQyro7AIWryBEYNvVdQwDAu/ZZrKlbpKIn0DXpvr5g3PqQP61hn3uPG7u7oUhzpY+bh2pPSQy9xwrz1qfVAfpS1Oi1ile6bm9IH8SrIGvRZxcHoztw8IJ10OqML9LlF8D7fy+tM3AmJmjxkbhSsYpWeUhtqY+a8dZPgpfQhtaUyWLMHGPAqqH52wDo+nFRXV1ntOgHmEdPh2gnKc2pbIVjoMJ2tsapNBQ+1vVPBKCidGsFbtIPN0HhAbWVxvaT1JqWnhaMAt6fohQ10987nUrqZTKxrnUilfWrzAtIVX1VOX/xEh9B+BHVCbV7A7LjQi2qrLs+Pf1h9CSlbOg2gYGAuaKQmwGig/UloL/pwjdqOuFjqcrx7+3t29jpDwb9X4WI6wKqW2o7gPhtzQRNxUKP6+x9nL4e/aDPEyShQekptR1zU/RzUASDIAjr9Q5vi32hbCbFxgDaSEAfnABAEPg7aTkS96fai8XiCwzRsKI5lDnj29DttitB2IqJb6mbdbzdsKI4QHACbPAsOcFX/cyxzABcIXcUAa10Qd9MDu1FzcXAOeHDvC22GOCuI6HaZq30/jsePvv5fA4DhkOqWASmS9ikh6wxBehE0VxPAUbQ/MdFFUZtZoAwQEGlfoqJZAAoDq5GAqgJBj4sR0mI3SuNIf6MNm4ojvxYAQfSHN3771ifremfqjC5S+2EjVOaLjpw42njDBcqo7Qh8hsI0biQO3w5YemzmIhNw+HaAlQHySMcBDu8O4Ob/HOkjcA6fDoDP76jNC0ivCTh8OsBaA1CwHhDcGOHw6IAMPuyiNlvgl532xbWUz/dztZrvc4IsR21lkR4FIQiCe6m3P0c6FvhXwdzn2JgzwjJnghwuCiMvWlX4FCEZEH2odOBbRRLpI9rxOqiw6CkLzB/ojN4gZOEh76qStyrQmfTJsStBymM3PJoCedTF+aGk8CWpdIc+uxhm6yzImIDTVHLYryLA7HBEn9E5+Bsh33EBSvYmeV4C87O4VtcOuHEDH3S0NeSLgAcxX5g4/7AaiptKC5s2+ZcpxgPpugHWJXCcZZ3rhww6Q6V989F19ZEBvzbtpgfBvu2q4DQxvxPGt4m/Ls3J/N/GGLwO/AVgHSEJDd1zjAAAAABJRU5ErkJggg=="
+               }
+}
